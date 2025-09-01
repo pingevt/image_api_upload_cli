@@ -1,0 +1,24 @@
+{
+  "name": "image_api_upload_cli",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare-csv": "node prepare-csv.js",
+    "upload": "node upload-from-csv.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@inquirer/prompts": "^7.8.4",
+    "axios": "^1.11.0",
+    "csv-parser": "^3.2.0",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^17.2.1",
+    "fast-glob": "^3.3.3",
+    "form-data": "^4.0.4"
+  }
+}
